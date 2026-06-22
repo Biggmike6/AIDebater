@@ -1,0 +1,92 @@
+.DebateContainer{
+    padding: 0 100px;
+}
+.headComponent.headComponent{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.headComponent button{
+    background-color: var(--bg-color);
+    border: none;
+    padding: 10px 20px;
+    border: 2px solid green;
+    border-radius: var(--border);
+}
+.headComponent button:hover{
+    cursor: pointer;
+    background-color: rgb(66, 75, 66);
+}
+.users{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+.You,
+.Persona{
+    border-radius: var(--border);
+    background-color: var(--bg-color);
+    padding:5px 30px;
+    font-size: 14px;
+}
+.You{
+    border: 1px solid white;
+}
+.Persona{
+    border: 1px solid red;
+    background-color: rgb(84, 56, 56);
+}
+.DebateContainer em{
+    font-weight: 200;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.AIAnswers{
+    margin-top: 30px;
+    width: 600px;
+}
+.debatePoints{
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+    position: absolute;
+    bottom: 50px;
+}
+.debatePoints textarea{
+    width: 500px;
+    padding: 5px;
+    background-color: var(--bg-color);
+    border-radius: var(--border);
+}
+
+.debatePoints button{
+    background-color: var(--BtnColor);
+    padding: 10px 20px;
+    border: none;
+    border-radius: var(--border);
+}
+.debatePoints button:hover{
+    background-color: rgb(5, 112, 5);
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    body{
+        padding: 0;
+    }
+    .DebateContainer{
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+   .users{
+    
+}
+    .debatePoints textarea{
+        width: 400px;
+    }
+}
